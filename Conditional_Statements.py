@@ -1,5 +1,5 @@
 # 1.	Check if a number is positive, negative, or zero.
-n=int(input("Enter a no: "))
+# n=int(input("Enter a no: "))
 
 # if n>0:
 #     print("Positive no.")
@@ -18,7 +18,7 @@ n=int(input("Enter a no: "))
 
 # ------------------------------------------------------
 # 3.	Find the greater of two numbers.
-n1=int(input("Enter second no.: "))
+# n1=int(input("Enter second no.: "))
 # if n>n1:
 #     print(n, "is the greater among 2 no.s")
 # else :
@@ -26,7 +26,7 @@ n1=int(input("Enter second no.: "))
 
 #---------------------------------------------------------
 #4.	Find the greatest of three numbers.    
-n2=int(input("Enter third no.: "))
+# n2=int(input("Enter third no.: "))
 
 # if n>n1:
 #     if n>n2:
@@ -130,9 +130,64 @@ n2=int(input("Enter third no.: "))
 # -----------------------------------------------------------
 # 13.	Check if three sides can form a triangle.
 
-if n>0 and n1>0 and n2>0 and n+n1>n2 and n1+n2>n and n+n2>n1:
-    print("Can form a triangle")
-else:
-    print("Nope")
+# def can_form_triangle(a, b, c):
+#     return a > 0 and b > 0 and c > 0 and a + b > c and a + c > b and b + c > a
 
+# -----------------------------------------------------------------------------
+# 14. Triangle type
+# def triangle_type(a, b, c):
+#     if not can_form_triangle(a, b, c):
+#         return "Not a valid triangle"
+#     if a == b == c:
+#         return "Equilateral"
+#     elif a == b or b == c or a == c:
+#         return "Isosceles"
+#     return "Scalene"
 
+# -------------------------------------------------------------
+# 15.	Find the largest among four numbers.
+# def largest_of_four(a,b,c,d):
+#     return max(a,b,c,d)
+# print(largest_of_four(4,7,5,1))
+
+# --------------------------------------------------
+# 16.	Check whether a number is a three-digit number.
+# n = int(input("Enter a no : "))
+
+# if 100<= abs(n)<=999:
+#     print("it is a 3 digit number.")
+# else:
+#     print("it is not a 3 digit no.")    
+
+# -------------------------------------------------------
+# 17.	Calculate electricity bill using slab rates.
+
+# unit= int(input("Enter units: "))
+
+# if unit<0:
+#     print("Invalid unit")
+# else:
+#     if unit<=100:
+#         print(unit*1.50)
+#     elif 100 < unit <= 200:
+#         print((100*1.50)+(unit-100)*2.50)
+#     else:
+#         print((100*1.50 + 100*2.50 +(unit-200)*4.00))
+
+# --------------------------------------------------------------
+# 18.	Calculate income tax based on income slabs.
+# income= int(input("Enter income: "))
+def income_tax(income):
+    if income < 0:
+        raise ValueError("Income cannot be negative")
+
+    tax = 0.0
+    if income > 300000:
+        tax += min(income - 300000, 300000) * 0.05
+    if income > 600000:
+        tax += min(income - 600000, 400000) * 0.10
+    if income > 1000000:
+        tax += (income - 1000000) * 0.15
+    return tax
+
+print(income_tax(800000))
