@@ -176,18 +176,26 @@
 
 # --------------------------------------------------------------
 # 18.	Calculate income tax based on income slabs.
-# income= int(input("Enter income: "))
-def income_tax(income):
-    if income < 0:
-        raise ValueError("Income cannot be negative")
+# def income_tax(income):
+#     if income < 0:
+#         raise ValueError("Income cannot be negative")
 
-    tax = 0.0
-    if income > 300000:
-        tax += min(income - 300000, 300000) * 0.05
-    if income > 600000:
-        tax += min(income - 600000, 400000) * 0.10
-    if income > 1000000:
-        tax += (income - 1000000) * 0.15
-    return tax
+#     tax = 0.0
+#     if income > 300000:
+#         tax += min(income - 300000, 300000) * 0.05
+#     if income > 600000:
+#         tax += min(income - 600000, 400000) * 0.10
+#     if income > 1000000:
+#         tax += (income - 1000000) * 0.15
+#     return tax
 
-print(income_tax(800000))
+# print(income_tax(800000))
+
+# ---------------------------------------------------------
+# 19.	Check if a student passes (minimum 35 marks in each subject).
+
+marks= int(input("Enter marks: "))
+
+if marks>35:
+    print("Student passes the exam")
+    
